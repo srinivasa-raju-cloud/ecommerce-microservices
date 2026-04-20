@@ -7,8 +7,6 @@
 
 A professional implementation of an e-commerce system using microservice architecture with Saga pattern for distributed transaction management.
 
-*Created by: hacisimsek*  
-*Last Updated: 2025-05-26 18:40:03*
 
 ## Table of Contents
 
@@ -305,4 +303,4 @@ Use Postman or curl to test the full order processing flow:
 
 ---
 
-*© 2025 hacisimsek. All rights reserved.*
+*© 2025 Srinivas. All rights reserved.*
